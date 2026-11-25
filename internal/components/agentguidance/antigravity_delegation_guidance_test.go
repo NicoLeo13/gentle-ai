@@ -44,12 +44,12 @@ func TestAntigravityOrchestratorDelegationGuidance(t *testing.T) {
 		t.Errorf("orchestrator guidance must describe call_mcp_tool usage for lazy MCP tools")
 	}
 
-	// 4. Standalone mode: requires define_subagent before invoke_subagent when pi-bridge is not active.
+	// 4. Standalone mode: routes bounded ODD work to installed role agents via invoke_subagent, using define_subagent for ad-hoc roles.
 	if !strings.Contains(content, "when `pi-bridge` is not active (native standalone Antigravity bounded ODD work)") {
 		t.Errorf("orchestrator guidance must distinguish native standalone sessions when pi-bridge is not active")
 	}
-	if !strings.Contains(content, "call `define_subagent` to create a general-purpose worker with a scoped mission, then `invoke_subagent` with the defined name") {
-		t.Errorf("orchestrator guidance must instruct standalone mode to call define_subagent before invoke_subagent")
+	if !strings.Contains(content, "call `invoke_subagent` with the installed role agent") || !strings.Contains(content, "use `define_subagent` before `invoke_subagent` only for ad-hoc roles") {
+		t.Errorf("orchestrator guidance must instruct standalone mode to route to installed role agents and use define_subagent for ad-hoc roles")
 	}
 
 	// 5. Deduplication check applies across both bridge and standalone modes.
