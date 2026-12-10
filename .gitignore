@@ -41,3 +41,8 @@ dist/
 # Python
 __pycache__/
 *.pyc
+
+# Syncthing-synced copies and local handoffs
+skills/system/
+.syncthing.*.tmp
+HANDOFF_PRS.md
