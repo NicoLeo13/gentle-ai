@@ -1,6 +1,6 @@
 # Shared ODD references
 
-This directory contains ordinary Markdown references for Organic Driven Development (ODD), Engram memory, skill resolution, optional research, and native review. It is not an invokable skill and has no `SKILL.md`. `provider-defect-report.md` alone keeps the `gentle-ai-provider-defect-report` frontmatter so Gentle Shell and Gentle AI ship the same workflow text; here it is read by path, not invoked.
+This directory contains ordinary Markdown references for Organic Driven Development (ODD), Engram memory, skill resolution, optional research, and native review. It is not an invokable skill and has no `SKILL.md`. `provider-defect-report.md` alone carries skill frontmatter under the unique name `gentle-ai-provider-defect-report-shared` (so Pi skill discovery does not collide it with the Gentle Shell package skill of the same workflow text); here it is read by path, not invoked.
 
 ## Contents
 

@@ -317,7 +317,7 @@ func TestCoordinatorOrchestratorsCarryGentleAIProviderDefectHandoff(t *testing.T
 	for _, path := range []string{providerDefectHandoffCanonicalPath} {
 		t.Run(path, func(t *testing.T) {
 			skill := MustRead(path)
-			if !strings.HasPrefix(skill, "---\nname: gentle-ai-provider-defect-report\n") {
+			if !strings.HasPrefix(skill, "---\nname: gentle-ai-provider-defect-report-shared\n") {
 				t.Errorf("%s does not carry the shared skill frontmatter name", path)
 			}
 			contract := providerDefectHandoffSection(t, path)

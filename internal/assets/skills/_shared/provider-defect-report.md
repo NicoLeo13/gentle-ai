@@ -1,5 +1,5 @@
 ---
-name: gentle-ai-provider-defect-report
+name: gentle-ai-provider-defect-report-shared
 description: "Trigger: Gentle AI provider defect, report a gentle-ai defect, gentle-ai invocation failure or refusal, provider-defect consent handoff. Classify, ask consent, privacy-scrub, and report or comment on gentle-ai issues."
 license: Apache-2.0
 metadata:
